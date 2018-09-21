@@ -1,5 +1,3 @@
-# PiDuino
-
 _Arduino on Pi boards, the best of both worlds._
 
 PiDuino was born from a question from one of my students who asked me why 
