@@ -34,6 +34,7 @@ You can also generate Debian packages with:
      fakeroot make package
 
 then install them:
+
      sudo apt install ./*.deb
 
 ## Build full doxygen documentation
