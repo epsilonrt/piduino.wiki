@@ -1,3 +1,5 @@
+As PiDuino uses the same API as Arduino, just go to the [Arduino reference](https://www.arduino.cc/reference/en/), or any site that explains the functions of the Arduino language.
+
 ## First Example, Blink !
 
 The [examples](https://github.com/epsilonrt/piduino/tree/master/examples) folder 
