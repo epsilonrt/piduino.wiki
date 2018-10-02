@@ -18,7 +18,7 @@
 * Hardware PWM Pin support for BCM2835
 * Hardware PWM Pin support for AllWinnerH
 
-The rest of the things to do:
+**The rest of the things to do**:
 
 * Creating a web page
 * `pidbman` for managing the database of boards with Qt (in development [pidbman](https://github.com/epsilonrt/piduino/tree/dev-pidbman/database/pidbman)) 
