@@ -10,8 +10,8 @@ The dependencies are as follows:
 
 ## Installation
 
-    sudo apt-get update
-    sudo apt-get install libcppdb-dev pkg-config cmake libsqlite3-dev sqlite3 libudev-dev
+    sudo apt update
+    sudo apt install libcppdb-dev pkg-config cmake libudev-dev
     git clone https://github.com/epsilonrt/piduino.git
     cd piduino
     mkdir cmake-build-Release
