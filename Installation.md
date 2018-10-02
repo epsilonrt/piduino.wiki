@@ -26,10 +26,17 @@ To uninstall:
      cd cmake-build-Release
      sudo make uninstall
 
+## Build debian packages
+
 You can also generate Debian packages with:
 
-     make package
-     sudo dpkg -i * .deb
+     sudo apt-get install fakeroot
+     fakeroot make package
+
+then install them:
+     sudo apt install ./*.deb
+
+## Build full doxygen documentation
 
 To generate documentation in HTML format, you must install the pre-requisites:
 
