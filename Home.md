@@ -1,4 +1,8 @@
-_Arduino on Pi boards, the best of both worlds._
+# PiDuino
+
+Arduino on Pi boards, the best of both worlds.
+
+## Abstract
 
 PiDuino was born from a question from one of my students who asked me why 
 programming input-output on NanoPi was not as simple as on [Arduino](https://www.arduino.cc/).
@@ -12,6 +16,25 @@ This API must allow to use GPIO, Serial port, I2C bus and SPI... on
 [Nano Pi](http://www.nanopi.org/),[Orange Pi](http://www.orangepi.org/), 
 [Banana Pi](http://www.banana-pi.org/), [Beagle Board](https://beagleboard.org/)... 
 boards as on an Arduino board.
+
+There are some projects that have sought to meet this need but only to propose 
+a solution for a Pi card model.
+
+The best known is probably [wiringPi](https://github.com/WiringPi).
+wiringPi is a solution planned for Raspberry Pi and even though it there are 
+derivative versions on other Pi boards, these versions are "lame" versions from 
+a computing point of view of the original version.
+
+These are the reasons that led me not to choose wiringPi:
+
+* Even if there is a similarity with Arduino programming, there is has 
+differences that increase with time.  
+* wiringPi was designed in pure C, which is a definite brake on scalability 
+and is not very consistent with Arduino (The Arduino language is C++ !)  
+* wiringPi was designed for the Raspberry Pi and its adaptation for other Pi 
+boards is increasingly unthinkable, as and when of the arrival of new Pi boards.
+Just go to the [ArmBian](https://www.armbian.com/download/) 
+website to see the multitude of Pi models !
 
 What PiDuino offers:
 
@@ -28,68 +51,7 @@ C (`pinMode ()`, `digitalWrite ()`, ...).
 board "variant" **WITHOUT** programming.
 
 * An object design in C++ with a clear separation of the part specific to the platform. 
-Support for new SoCs is summarizes to add a part "driver" in the directory `src/gpio/arch`
+Support for new SoCs is summarizes to add a part "driver" in the directory `src/arch`
 
 * Utilities for manipulating GPIO signals: `pido`, retrieve information from the 
 board: `pinfo` or manage the Pi boards database: `pidbman`
-
-**PiDuino is in development**, version 0.3 currently but the completed parts are 
-functional on Broadcom SoC BCM283X and AllWinner Hx.
-
-The list of models present in the database is as follows:
-
-* NanoPi Core  
-* NanoPi Core with Mini Shield  
-* NanoPi Core2  
-* NanoPi Core2 with Mini Shield  
-* NanoPi M1  
-* NanoPi M1+  
-* NanoPi Neo  
-* NanoPi Neo 2  
-* NanoPi Neo Air  
-* NanoPi Neo+ 2  
-* RaspberryPi 2  
-* RaspberryPi 3  
-* RaspberryPi A  
-* RaspberryPi A+  
-* RaspberryPi B  
-* RaspberryPi B+  
-* RaspberryPi Compute Module  
-* RaspberryPi Compute Module 3  
-* RaspberryPi Zero  
-* RaspberryPi Zero Wifi  
-
-
-
-## Road Map
-
-**What was done ?**
-
-* GPIO modeling, GPIO connectors and pins  
-* Creation of database model and addition of all variants of Raspberry Pi, Nano Pi Neo, Neo2, Neo Plus 2, M1, M1 Plus.  
-* Creation of SoC access layers for Broadcom BCM283X and AllWinner Hx.  
-* Creating `pido` and `pinfo` utilities  
-* Switching iomap in C++  
-* Creating virtual classes IoDevice and FileDevice
-* analogWrite() with GPIO software PWM feature (Polling with thread) 
-* Emulate setup() and loop() for Arduino compatibility (in Arduino.h)
-* Cleaning the architecture detection  
-* I2C Bus API  
-* SPI Bus API  
-* Serial Port API  
-* Arduino Classes (String, Print, Stream....)  
-* Update README  
-
-The rest of the things to do:
-
-* `pidbman` for managing the database of boards with Qt (in development [pidbman](https://github.com/epsilonrt/piduino/tree/dev-pidbman/database/pidbman)) 
-* Enabling daemon mode for loop()
-* Hardware PWM Pin support
-* analogWrite() with Software PWM feature (Kernel driver module)
-* analogWrite() with external DAC ([IIO](https://01.org/linuxgraphics/gfx-docs/drm/driver-api/iio/intro.html))  
-* analogRead() with external ADC or Sensor ([IIO](https://01.org/linuxgraphics/gfx-docs/drm/driver-api/iio/intro.html))  
-* Man Pages for Utilities  
-* Database Doxygen Documentation (English)  
-* Creating a web page
-
-
