@@ -30,6 +30,9 @@ To uninstall:
 
 You can also generate Debian packages with:
 
+     cd cmake-build-Release
+     rm -fr *
+     cmake -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release ..
      sudo apt-get install fakeroot
      fakeroot make package
 
