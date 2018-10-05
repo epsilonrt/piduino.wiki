@@ -7,6 +7,8 @@ The fastest and safest way to install piduino is to use the APT repository from 
     sudo apt update
     sudo apt install libpiduino-dev piduino-utils
 
+This repository provides Piduino packages for `armhf` and `arm64` architectures.
+
 ## Build from source
 
 The compilation requires a compiler [g ++](https://gcc.gnu.org) managing [C++11](https://en.wikipedia.org/wiki/C%2B%2B11), the compilation has been made with gcc version 6.3.0 20170516. This compiler is usually installed with a complete tool chain on Linux systems used on Pi boards.
