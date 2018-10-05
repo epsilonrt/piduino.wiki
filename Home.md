@@ -11,7 +11,7 @@ At this time, the SoC models supported are AllWinner H-Series and Broadcom
 BCM2708 through 2710 which allows it to be used on Raspberry Pi, most Nano Pi, 
 Orange Pi and Banana Pi.
 
-
+## Genesis of the project
 
 PiDuino was born from a question from one of my students who asked me why 
 programming input-output on NanoPi was not as simple as on [Arduino](https://www.arduino.cc/).
@@ -45,6 +45,8 @@ Support for new SoCs is summarizes to add a part "driver" in the directory `src/
 
 * Utilities for manipulating GPIO signals: `pido`, retrieve information from the 
 board: `pinfo` or manage the Pi boards database: `pidbman`
+
+## Project status
 
 **PiDuino is in development**, version 0.3 currently but the completed parts are 
 functional on Broadcom SoC BCM283X and AllWinner Hx.
