@@ -17,18 +17,20 @@ The dependencies are as follows:
 
 * libcppdb-dev which provides [CppDB](http://cppcms.com/sql/cppdb/) for access to the database  
 * libudev-dev which provides [libudev](https://www.freedesktop.org/software/systemd/man/libudev.html) for enumerate devices  
-* Qt if you want to compile the database management tool [pidbman](https://github.com/epsilonrt/piduino/tree/dev-pidbman/database/pidbman).
+* Qt if you want to compile the database management tool [pidbman](https://github.com/epsilonrt/piduino/tree/dev-pidbman/database/pidbman).  
 
-      sudo apt update
-      sudo apt install libcppdb-dev pkg-config cmake libudev-dev
-      git clone https://github.com/epsilonrt/piduino.git
-      cd piduino
-      mkdir cmake-build-Release
-      cd cmake-build-Release
-      cmake ..
-      make 
-      sudo make install
-      sudo ldconfig
+To build from sources you must do the following:
+
+    sudo apt update
+    sudo apt install libcppdb-dev pkg-config cmake libudev-dev
+    git clone https://github.com/epsilonrt/piduino.git
+    cd piduino
+    mkdir cmake-build-Release
+    cd cmake-build-Release
+    cmake ..
+    make 
+    sudo make install
+    sudo ldconfig
 
 To uninstall:
 
