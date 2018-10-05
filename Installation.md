@@ -1,4 +1,4 @@
-## Installation from [piduino.org](http://apt.piduino.org) debian repository
+## Installation from repository
 
 The fastest and safest way to install piduino is to use the APT repository from [piduino.org](http://apt.piduino.org), so you should do the following :
 
