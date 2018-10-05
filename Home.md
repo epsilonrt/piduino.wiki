@@ -4,6 +4,17 @@ Arduino on Pi boards, the best of both worlds.
 
 ## Abstract
 
+PiDuino is a C ++ library for Pi boards that allows the use of I/O like GPIO,
+I2C, SPI, UART ... with an API as close as possible to the Arduino language.  
+The description of Pi cards uses a stored "Object" model in a database that 
+allows to add new models of boards easily.  
+
+At this time, the SoC models supported are AllWinner H-Series and Broadcom 
+BCM2708 through 2710 which allows it to be used on Raspberry Pi, most Nano Pi, 
+Orange Pi and Banana Pi.
+
+
+
 PiDuino was born from a question from one of my students who asked me why 
 programming input-output on NanoPi was not as simple as on [Arduino](https://www.arduino.cc/).
 
@@ -16,25 +27,6 @@ This API must allow to use GPIO, Serial port, I2C bus and SPI... on
 [Nano Pi](http://www.nanopi.org/),[Orange Pi](http://www.orangepi.org/), 
 [Banana Pi](http://www.banana-pi.org/), [Beagle Board](https://beagleboard.org/)... 
 boards as on an Arduino board.
-
-There are some projects that have sought to meet this need but only to propose 
-a solution for a Pi card model.
-
-The best known is probably [wiringPi](https://github.com/WiringPi).
-wiringPi is a solution planned for Raspberry Pi and even though it there are 
-derivative versions on other Pi boards, these versions are "lame" versions from 
-a computing point of view of the original version.
-
-These are the reasons that led me not to choose wiringPi:
-
-* Even if there is a similarity with Arduino programming, there is has 
-differences that increase with time.  
-* wiringPi was designed in pure C, which is a definite brake on scalability 
-and is not very consistent with Arduino (The Arduino language is C++ !)  
-* wiringPi was designed for the Raspberry Pi and its adaptation for other Pi 
-boards is increasingly unthinkable, as and when of the arrival of new Pi boards.
-Just go to the [ArmBian](https://www.armbian.com/download/) 
-website to see the multitude of Pi models !
 
 What PiDuino offers:
 
@@ -55,3 +47,21 @@ Support for new SoCs is summarizes to add a part "driver" in the directory `src/
 
 * Utilities for manipulating GPIO signals: `pido`, retrieve information from the 
 board: `pinfo` or manage the Pi boards database: `pidbman`
+
+**PiDuino is in development**, version 0.3 currently but the completed parts are 
+functional on Broadcom SoC BCM283X and AllWinner Hx.
+
+The list of models present in the database is as follows:
+
+| Nano Pi                           | Raspberry Pi                   | 
+|-----------------------------------|--------------------------------| 
+| NanoPi Neo Core                   | RaspberryPi 2                  | 
+| NanoPi Neo Core with Mini Shield  | RaspberryPi 3                  | 
+| NanoPi Neo Core2                  | RaspberryPi A                  | 
+| NanoPi Neo Core2 with Mini Shield | RaspberryPi A+                 | 
+| NanoPi M1                         | RaspberryPi B                  | 
+| NanoPi M1+                        | RaspberryPi B+                 | 
+| NanoPi Neo                        | RaspberryPi Compute Module     | 
+| NanoPi Neo 2                      | RaspberryPi Compute Module 3   | 
+| NanoPi Neo Air                    | RaspberryPi Zero               | 
+| NanoPi Neo+ 2                     | RaspberryPi Zero Wifi          | 
