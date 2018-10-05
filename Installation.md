@@ -5,7 +5,7 @@
     sudo apt update
     sudo apt install libpiduino-dev piduino-utils
 
-## Build
+## Build from source
 
 The compilation requires a compiler [g ++](https://gcc.gnu.org) managing [C++11](https://en.wikipedia.org/wiki/C%2B%2B11), the compilation has been made with gcc version 6.3.0 20170516. This compiler is usually installed with a complete tool chain on Linux systems used on Pi boards.
 
@@ -31,7 +31,7 @@ To uninstall:
      cd cmake-build-Release
      sudo make uninstall
 
-### Build debian packages
+### Debian packages
 
 You can also generate Debian packages with:
 
@@ -45,9 +45,14 @@ then install them:
 
      sudo apt install ./*.deb
 
-### Build full doxygen documentation
+### Doxygen documentation
 
 To generate documentation in HTML format, you must install the pre-requisites:
 
-    sudo apt-get install doxygen doxygen-latex doxygen-doc doxygen-gui graphviz
-    make doc
+     sudo apt-get install doxygen doxygen-latex doxygen-doc doxygen-gui graphviz
+
+then built the doc:
+
+     cd cmake-build-Release
+     cmake -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release  -DPIDUINO_WITH_DOXYGEN_DOC=1 ..
+     make doc
