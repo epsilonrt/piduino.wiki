@@ -1,4 +1,4 @@
-_PiDuino, Arduino on Pi boards, the best of both worlds_
+_Arduino on Pi boards, the best of both worlds_
 
 ## Abstract
 
