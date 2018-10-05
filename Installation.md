@@ -1,4 +1,4 @@
-## Installation from apt.piduino.org debian repository
+## Installation from [piduino.org](http://apt.piduino.org) debian repository
 
     wget -O- http://www.piduino.org/piduino-key.asc | sudo apt-key add -
     sudo add-apt-repository 'deb http://apt.piduino.org stretch piduino'
