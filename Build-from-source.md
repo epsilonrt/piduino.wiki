@@ -30,7 +30,7 @@ You can also generate Debian packages with:
 
      cd cmake-build-Release
      rm -fr *
-     cmake -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release ..
+     cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr ..
      sudo apt-get install fakeroot
      fakeroot make package
 
