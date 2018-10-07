@@ -51,10 +51,10 @@ board: `pinfo` or manage the Pi boards database: `pidbman`
 There are some projects that have sought to meet this need but only to propose 
 a solution for a Pi card model.
 
-The best known is probably [wiringPi](https://github.com/WiringPi).
+The best known is probably wiringPi.
 wiringPi is a solution planned for Raspberry Pi and even though it there are 
 derivative versions on other Pi boards, these versions are "lame" versions from 
-a computing point of view of the original version.
+a software engineering point of view of the original version.
 
 These are the reasons that led me not to choose wiringPi:
 
