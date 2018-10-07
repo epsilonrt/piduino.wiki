@@ -46,8 +46,8 @@ Support for new SoCs is summarizes to add a part "driver" in the directory `src/
 * Utilities for manipulating GPIO signals: `pido`, retrieve information from the 
 board: `pinfo` or manage the Pi boards database: `pidbman`
 
-_Note_
-----
+### Note
+
 There are some projects that have sought to meet this need but only to propose 
 a solution for a Pi card model.
 
