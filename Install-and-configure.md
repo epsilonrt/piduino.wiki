@@ -11,7 +11,7 @@ This repository provides Piduino packages for `armhf` and `arm64` architectures.
 In the above commands, the repository is a Debian Stretch distribution, but you 
 can also choose Ubuntu Xenial or Bionic by replacing `stretch` with `xenial` or 
 `bionic`. It may be necessary to install the `software-properties-common` 
-package on Xenial for use `add-apt-repository`.
+package for `add-apt-repository`.
 
 ## Configuration
 
