@@ -13,6 +13,15 @@ can also choose Ubuntu Xenial or Bionic by replacing `stretch` with `xenial` or
 `bionic`. It may be necessary to install the `software-properties-common` 
 package for `add-apt-repository`.
 
+For Raspbian you have to do a little different :
+
+    wget -O- http://www.piduino.org/piduino-key.asc | sudo apt-key add -
+    echo 'deb http://raspbian.piduino.org stretch piduino' | sudo tee /etc/apt/sources.list.d/piduino.list
+    sudo apt update
+    sudo apt install libpiduino-dev piduino-utils
+
+The Raspbian repository provides Piduino packages for `armhf` and `arm64` architectures for Stretch only.
+
 ## Configuration
 
 The PI board model is dynamically detected when starting the Piduino program by 
