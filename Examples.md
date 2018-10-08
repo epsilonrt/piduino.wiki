@@ -75,7 +75,7 @@ You can then execute the program :
     $ sudo ./blink
 
 `sudo` is necessary for an access to the memory mapping of the GPIO. 
-You can enable the SETUID bit to avoid `sudo` in the future :
+You can enable the **setuid** bit to avoid `sudo` in the future :
 
     $ sudo chmod u+s blink
     $ ./blink
