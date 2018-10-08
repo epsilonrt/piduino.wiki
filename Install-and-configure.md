@@ -1,6 +1,6 @@
 ## Installation from repository
 
-The fastest and safest way to install piduino is to use the APT repository from [piduino.org](http://apt.piduino.org), so you should do the following :
+The fastest and safest way to install piduino on Debian/Armbian is to use the APT repository from [piduino.org](http://apt.piduino.org), so you should do the following :
 
     wget -O- http://www.piduino.org/piduino-key.asc | sudo apt-key add -
     sudo add-apt-repository 'deb http://apt.piduino.org stretch piduino'
