@@ -2,7 +2,7 @@ _Arduino on Pi boards, the best of both worlds_
 
 ## Abstract
 
-PiDuino is a C ++ library for Pi boards that allows the use of I/O like GPIO,
+PiDuino is a C++ library for Pi boards that allows the use of I/O like GPIO,
 I2C, SPI, UART ... with an API as close as possible to the Arduino language.  
 The description of Pi cards uses a stored "Object" model in a database that 
 allows to add new models of boards easily.  
