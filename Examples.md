@@ -69,6 +69,16 @@ command:
 
 The last part of the command uses `pkg-config` to add the build options to `g++`
 in order to compile the program correctly.
+    
+You can then execute the program (`sudo` is necessary for an access to the 
+memory mapping of the GPIO):
+
+    $ sudo ./blink
+
+You can enable the SETUID bit to avoid `sudo` in the future :
+
+    $ sudo chmod u+s blink
+    $ ./blink
 
 To have a more user-friendly development environment, it is advisable to use 
 [Codelite](http://epsilonrt.fr/index.php/2018/05/21/utilisation-de-codelite-sous-nanopi/), 
