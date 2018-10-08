@@ -20,7 +20,7 @@ For Raspbian you have to do a little different :
     sudo apt update
     sudo apt install libpiduino-dev piduino-utils
 
-The Raspbian repository provides Piduino packages for `armhf` and `arm64` architectures for Stretch only.
+The Raspbian repository provides Piduino packages for `armhf` architecture for Stretch only.
 
 ## Configuration
 
