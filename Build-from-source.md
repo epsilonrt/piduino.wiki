@@ -4,7 +4,7 @@ The dependencies are as follows:
 
 * libcppdb-dev which provides [CppDB](http://cppcms.com/sql/cppdb/) for access to the database  
 * libudev-dev which provides [libudev](https://www.freedesktop.org/software/systemd/man/libudev.html) for enumerate devices  
-* Qt if you want to compile the database management tool [pidbman](https://github.com/epsilonrt/piduino/tree/dev-pidbman/database/pidbman).  
+* Qt if you want to compile the database management tool [pidbm](https://github.com/epsilonrt/pidbm).  
 
 To build from sources you must do the following:
 
