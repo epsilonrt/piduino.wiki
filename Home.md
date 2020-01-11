@@ -69,20 +69,5 @@ website to see the multitude of Pi models !
 
 ## Project status
 
-**PiDuino is in development**, version 0.3 currently but the completed parts are 
+**PiDuino is in development**, version 0.5 currently but the completed parts are 
 functional on Broadcom SoC BCM283X and AllWinner Hx.
-
-The list of models present in the database is as follows:
-
-| Nano Pi                           | Raspberry Pi                   | 
-|-----------------------------------|--------------------------------| 
-| NanoPi Neo Core                   | RaspberryPi 2                  | 
-| NanoPi Neo Core with Mini Shield  | RaspberryPi 3                  | 
-| NanoPi Neo Core2                  | RaspberryPi A                  | 
-| NanoPi Neo Core2 with Mini Shield | RaspberryPi A+                 | 
-| NanoPi M1                         | RaspberryPi B                  | 
-| NanoPi M1+                        | RaspberryPi B+                 | 
-| NanoPi Neo                        | RaspberryPi Compute Module     | 
-| NanoPi Neo 2                      | RaspberryPi Compute Module 3   | 
-| NanoPi Neo Air                    | RaspberryPi Zero               | 
-| NanoPi Neo+ 2                     | RaspberryPi Zero Wifi          | 
