@@ -57,22 +57,3 @@
 | 51 | RaspberryPi 4B (0xB03111)               | 0xB03111             |
 | 52 | RaspberryPi 4B (0xC03111)               | 0xC03111             |
 | 53 | RaspberryPi 4B (0xC03112)               | 0xC03112             |
-
-Work is underway to add functionality to `pinfo` to manage the database...
-
-For now, it is possible to manage the database using a [sqlite3 client](https://sqlite.org/cli.html).
-
-Examples of use cases are provided in the [piduino-db-use_cases.md](https://github.com/epsilonrt/piduino/blob/master/database/piduino-db-use_cases.md) file.
-
-The condition to be able to add a board to the database is that **it uses one of the SoCs supported by Piduino**.
-
-**The list of SoCs**
-
-| id | name    |
-|----|---------|
-| 0  | Bcm2708 |
-| 1  | Bcm2709 |
-| 2  | Bcm2710 |
-| 5  | Bcm2711 |
-| 3  | H3      |
-| 4  | H5      |
