@@ -57,3 +57,5 @@
 | 51 | RaspberryPi 4B (0xB03111)               | 0xB03111             |
 | 52 | RaspberryPi 4B (0xC03111)               | 0xC03111             |
 | 53 | RaspberryPi 4B (0xC03112)               | 0xC03112             |
+
+The list of revision codes for Raspberry Pi boards can be found on [this page](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#raspberry-pi-revision-codes)
