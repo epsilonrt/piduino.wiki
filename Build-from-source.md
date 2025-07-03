@@ -9,7 +9,7 @@ The dependencies are as follows:
 To build from sources you must do the following:
 
     sudo apt update
-    sudo apt install libcppdb-dev pkg-config cmake libudev-dev
+    sudo apt install libcppdb-dev pkg-config cmake libudev-dev valgrind libunittest++-dev
     git clone https://github.com/epsilonrt/piduino.git
     cd piduino
     mkdir cmake-build-Release
